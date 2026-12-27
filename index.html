@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f7f7">
+<title>Milena Maurer</title>
+<style>
+@font-face {
+  font-family: "Roboto";
+  src: url("./assets/Roboto-Regular.ttf") format("truetype");
+  font-style: normal; font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("./assets/Roboto-Light.ttf") format("truetype");
+  font-style: normal; font-weight: 300; font-display: swap;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #f7f7f7; font-family: "Roboto", Arial, sans-serif; }
+.page {
+  position: relative;
+  width: min(100vw, 440px);
+  margin: 0 auto;
+  aspect-ratio: 440 / 956;
+  background: url("./assets/main.png") top center / 100% 100% no-repeat;
+}
+.link {
+  position: absolute;
+  display: block;
+  color: #5b1719;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  outline-offset: 3px;
+}
+.link::after {
+  content: "";
+  position: absolute;
+  left: 25%;
+  width: 50%;
+  height: 1px;
+  top: 61%;
+  background: currentColor;
+  display: none;
+}
+/* Hotspots follow the original 440 × 956 Figma frame. */
+ .projects { left: 25.8%; top: 29.8%; width: 49.7%; height: 7.7%; }
+.art      { left: 25%;   top: 39.1%; width: 49.7%; height: 7.7%; }
+.music    { left: 25%;   top: 48.3%; width: 49.7%; height: 7.7%; }
+.about    { left: 25%;   top: 57.5%; width: 49.7%; height: 7.7%; color: #a8c3e1; }
+.contact  { left: 25%;   top: 66.7%; width: 49.7%; height: 7.7%; color: #a8c3e1; }
+.russian  { left: 40%; top: 80.8%; width: 20%; height: 4%; color: #a8c3e1; }
+
+/* The Figma composition is taller than a single 956px screen in the source PNG
+   only if rendered at a different width. Keep its exact frame proportions. */
+@media (min-width: 441px) {
+  .page { width: 440px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .link::after { transition: none; }
+}
+</style>
+</head>
+<body>
+<main class="page" aria-label="Milena Maurer main page">
+  <a class="link projects" href="./projects.html" aria-label="Projects"></a>
+  <a class="link art" href="./art.html" aria-label="Art"></a>
+  <a class="link music" href="./music.html" aria-label="Music"></a>
+  <a class="link about" href="./about.html" aria-label="About"></a>
+  <a class="link contact" href="./contact.html" aria-label="Contact"></a>
+  <a class="link russian" href="./index-ru.html" aria-label="Русский"></a>
+</main>
+</body>
+</html>
